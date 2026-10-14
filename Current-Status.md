@@ -1,0 +1,68 @@
+# Common
+- [X] Initial Boot
+- [X] Serial Console
+- [X] Buttons
+- [X] EMMC/mmc0
+- [X] SD Card/mmc1
+- [X] Display
+- [ ] Display Backlight
+- [X] Touchscreen
+- [X] Multi touch
+- [X] Earpiece
+- [X] Speaker
+- [X] Microphones
+- [X] 3.5mm jack
+- [X] Flash
+- [X] Notification LED
+- [X] Front Camera
+- [X] Back Camera
+- [X] Ultrawide Camera
+- [X] Depth Camera
+- [X] Macro Camera
+- [X] Charging
+- [X] Battery
+- [X] USB Host
+- [X] USB Guest
+- [X] Proximity Sensor
+- [X] Light Sensor
+- [X] Accel
+- [X] Gyro
+- [ ] Motorola Gestures
+- [ ] ABOV Captive SAR Sensors
+- [ ] Semtech Captive SAR Sensors
+- [X] Bluetooth
+- [X] Modem
+- [X] Wifi
+- [ ] Wifi Hotspot 
+- [ ] Calling
+- [X] Mobile Data
+- [X] GPS
+- [X] Vibration
+- [X] DSP
+- [X] Neural Network Processor
+# Hardware Drivers
+- [X] Novatek NT36XXX SPI Touchscreen
+- [ ] Himax Touchscreen
+- [ ] FPC1020 Fingerprint Sensor
+- [ ] Goodix Fingerprint Sensor
+- [X] AWINIC AW8896 Audio Amplifier
+- [ ] AWINIC AW8896 DSP (?)
+# Motorola Drivers
+- [X] MOT_MMI_INFO
+- [X] MOT_SENSOR_CLASS
+- [X] MOT_MMI_ANNOTATE
+- [X] MOT_MMI_SYS_TEMP
+- [X] MOT_ABOV_SAR
+- [X] MOT_QPNP_SMBCHARGER
+- [X] MOT_UTAG
+- [X] Samsung EXFat Driver
+- [X] QPNP-POWER-ON-MMI - It won't be ported.
+- [X] TZLOG_DUMP - It won't be ported.
+- [X] WATCHDOG_CPU_CTX - It won't be ported.
+- [X] STMVL53L1 TOF Sensor - It won't be ported for now (used only in olson)
+- [X] LDC2114_KEYS - Capacitive button sensor on olson - It won't be ported for now.
+- [X] max170xx_battery_mmi - Not found in astro(olson maybe?) - It won't be ported for now.
+- [X] mmi_nfc_clk - only for olson - It won't be ported for now.
+- [X] moto_f_usbnet - It won't be ported.
+# Others
+- [X] Camera 3 HAL
