@@ -5,7 +5,7 @@
 - [X] EMMC/mmc0
 - [X] SD Card/mmc1
 - [X] Display
-- [ ] Display Backlight
+- [X] Display Backlight
 - [X] Touchscreen
 - [X] Multi touch
 - [X] Earpiece
@@ -27,14 +27,14 @@
 - [X] Light Sensor
 - [X] Accel
 - [X] Gyro
-- [ ] Motorola Gestures
-- [ ] ABOV Captive SAR Sensors
+- [X] Motorola Gestures
+- [X] ABOV Captive SAR Sensors
 - [ ] Semtech Captive SAR Sensors
 - [X] Bluetooth
 - [X] Modem
 - [X] Wifi
-- [ ] Wifi Hotspot 
-- [ ] Calling
+- [X] Wifi Hotspot 
+- [X] Calling
 - [X] Mobile Data
 - [X] GPS
 - [X] Vibration
@@ -43,7 +43,7 @@
 # Hardware Drivers
 - [X] Novatek NT36XXX SPI Touchscreen
 - [ ] Himax Touchscreen
-- [ ] FPC1020 Fingerprint Sensor
+- [X] FPC1020 Fingerprint Sensor
 - [ ] Goodix Fingerprint Sensor
 - [X] AWINIC AW8896 Audio Amplifier
 - [ ] AWINIC AW8896 DSP (?)
